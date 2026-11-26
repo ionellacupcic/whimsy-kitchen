@@ -29,7 +29,7 @@ Inspired by the games I grew up playing and the pixel-art worlds I still love. T
 
 🧁 Made with
 
-HTML · CSS · JavaScript · Custom pixel art · AI-assisted coding
+HTML · CSS · JavaScript · Custom art · AI-assisted coding
 
 💌 Why I made it
 
