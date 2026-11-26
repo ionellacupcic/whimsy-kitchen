@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#35205f"><title>Whimsy Kitchen 🍳</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Whimsy Kitchen home"><img class="brand-icon blueberry-logo" src="assets/blueberry-4.png" alt="Blueberry logo"><span>WHIMSY<br>KITCHEN</span></a>
+      <div class="player-strip"><div class="avatar"><img class="avatar-dog" src="assets/dog-avatar.png" alt="Player dog avatar"></div><div class="player-info"><b id="playerName">PLAYER ONE</b><span>LEVEL <strong id="level">1</strong> <i class="xp-track"><i id="xpFill"></i></i> <small id="xpText">0 / 100 XP</small></span></div></div>
+      <div class="wallet"><span>🪙</span><b id="coins">0</b><small>COINS</small></div>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+    </header>
+    <div class="layout">
+      <aside class="sidebar" id="sidebar">
+        <div class="side-label">YOUR WORLD</div>
+        <button class="nav-btn active" data-page="home"><span>🏡</span> Kitchen</button>
+        <button class="nav-btn" data-page="journal"><span>📔</span> Cooking Journal</button>
+        <button class="nav-btn" data-page="achievements"><span>🏆</span> Achievements</button>
+        <div class="side-divider"></div><div class="side-label">GAME MENU</div>
+        <button class="nav-btn" data-page="settings"><span>⚙️</span> Settings</button>
+        <div class="side-note"><div class="tiny-sun">☀️</div><b>Life maxxing with the girlies</b></div>
+        <div class="version">WHIMSY KITCHEN v1.4<br>MADE WITH ♥ & PIXELS</div>
+      </aside>
+      <main id="main" class="main-content" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
